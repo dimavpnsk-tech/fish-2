@@ -1,0 +1,5 @@
+{
+  "name": "Aquarium Friends",
+  "description": "An interactive aquarium game where two children can watch and feed colorful fish. Click the 'Feed Fish' button to drop food and see the fish swim to eat it.",
+  "requestFramePermissions": []
+}
